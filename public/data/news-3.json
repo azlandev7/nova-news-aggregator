@@ -1,0 +1,11 @@
+{
+  "items": [
+    {"id":201,"title":"Open-source projects hit funding goals","source":"The Verge","publishedAt":"2025-08-10T17:45:00Z","description":"Community sponsorships accelerate roadmaps.","url":"https://example.com/verge-oss","topics":["Technology","Startups"]},
+    {"id":202,"title":"WHO tracks new flu variant","source":"Reuters","publishedAt":"2025-08-10T17:15:00Z","description":"No travel advisories issued yet.","url":"https://example.com/reuters-flu","topics":["Health","World"]},
+    {"id":203,"title":"Pakistani athletes shine at Asian meet","source":"Dawn","publishedAt":"2025-08-10T16:50:00Z","description":"Medal tally improves with strong finishes.","url":"https://example.com/dawn-asian","topics":["Sports","World"]},
+    {"id":204,"title":"Banks explore tokenized deposits","source":"NYTimes","publishedAt":"2025-08-10T16:20:00Z","description":"Trials aim to cut settlement times.","url":"https://example.com/nyt-token","topics":["Business","Technology"]},
+    {"id":205,"title":"Mars drill uncovers hydrated minerals","source":"BBC","publishedAt":"2025-08-10T15:55:00Z","description":"Evidence hints at ancient water systems.","url":"https://example.com/bbc-mars","topics":["Science","World"]},
+    {"id":206,"title":"Remote work hubs grow in tier-2 cities","source":"Reuters","publishedAt":"2025-08-10T15:25:00Z","description":"Co-working providers see steady demand.","url":"https://example.com/reuters-remote","topics":["Business","Startups"]}
+  ],
+  "hasMore": true
+}

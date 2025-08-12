@@ -1,0 +1,17 @@
+{
+  "items": [
+    {"id":101,"title":"Rupee steadies on export inflows","source":"Dawn","publishedAt":"2025-08-10T23:45:00Z","description":"Currency traders cite improved outlook.","url":"https://example.com/dawn-rupee","topics":["Business","World"]},
+    {"id":102,"title":"Quantum network demo links cities","source":"Reuters","publishedAt":"2025-08-10T23:10:00Z","description":"Researchers encrypt messages over long distances.","url":"https://example.com/reuters-quantum","topics":["Science","Technology"]},
+    {"id":103,"title":"Premier League opening weekend","source":"BBC","publishedAt":"2025-08-10T22:40:00Z","description":"Promoted teams impress on debut.","url":"https://example.com/bbc-epl","topics":["Sports","World"]},
+    {"id":104,"title":"Ed-tech funding rebounds in Q3","source":"The Verge","publishedAt":"2025-08-10T22:05:00Z","description":"AI tutors and creator tools lead the way.","url":"https://example.com/verge-edtech","topics":["Startups","Technology"]},
+    {"id":105,"title":"Heatwave strains power grids","source":"NYTimes","publishedAt":"2025-08-10T21:35:00Z","description":"Utilities request conservation.","url":"https://example.com/nyt-heatwave","topics":["Science","Health"]},
+    {"id":106,"title":"Pakistan to host tech expo in Lahore","source":"Dawn","publishedAt":"2025-08-10T21:00:00Z","description":"Organizers expect record attendance.","url":"https://example.com/dawn-expo","topics":["Technology","Business"]},
+    {"id":107,"title":"Space telescope maps new exoplanets","source":"Al Jazeera","publishedAt":"2025-08-10T20:30:00Z","description":"Findings refine models of planet formation.","url":"https://example.com/aj-exoplanets","topics":["Science","World"]},
+    {"id":108,"title":"AI coding tools land in classrooms","source":"The Verge","publishedAt":"2025-08-10T20:05:00Z","description":"Students learn with real-time assistants.","url":"https://example.com/verge-classrooms","topics":["Technology","Startups"]},
+    {"id":109,"title":"Hydrogen buses roll out in Karachi","source":"Dawn","publishedAt":"2025-08-10T19:40:00Z","description":"Pilot program targets cleaner transit.","url":"https://example.com/dawn-hydrogen","topics":["Science","World"]},
+    {"id":110,"title":"VCs shift to profitability metrics","source":"Reuters","publishedAt":"2025-08-10T19:05:00Z","description":"Focus moves from growth-at-all-costs.","url":"https://example.com/reuters-vc","topics":["Business","Startups"]},
+    {"id":111,"title":"Nutrition study updates guidelines","source":"NYTimes","publishedAt":"2025-08-10T18:40:00Z","description":"Experts urge whole-food patterns.","url":"https://example.com/nyt-nutrition","topics":["Health","Science"]},
+    {"id":112,"title":"F1 teams reveal aero upgrades","source":"BBC","publishedAt":"2025-08-10T18:05:00Z","description":"Engineering race intensifies mid-season.","url":"https://example.com/bbc-f1","topics":["Sports","Technology"]}
+  ],
+  "hasMore": true
+}

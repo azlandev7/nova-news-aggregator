@@ -1,0 +1,15 @@
+{
+  "items": [
+    {"id":207,"title":"Semiconductor firms plan fab in KSA","source":"Reuters","publishedAt":"2025-08-10T14:55:00Z","description":"Consortium explores GCC-based manufacturing hub.","url":"https://example.com/reuters-ksa-fab","topics":["Business","Technology"]},
+    {"id":208,"title":"Karachi startups secure fresh seed rounds","source":"Dawn","publishedAt":"2025-08-10T14:25:00Z","description":"Founders cite strong regional investor appetite.","url":"https://example.com/dawn-karachi-seed","topics":["Startups","Business"]},
+    {"id":209,"title":"Open-source AI model released for edge devices","source":"The Verge","publishedAt":"2025-08-10T13:55:00Z","description":"Optimized for phones and wearables.","url":"https://example.com/verge-edge-ai","topics":["Technology","Startups"]},
+    {"id":210,"title":"Champions Trophy venues announced","source":"BBC","publishedAt":"2025-08-10T13:30:00Z","description":"Hosts confirm updated schedule and cities.","url":"https://example.com/bbc-ct-venues","topics":["Sports","World"]},
+    {"id":211,"title":"Study links quality sleep with exam performance","source":"NYTimes","publishedAt":"2025-08-10T13:05:00Z","description":"Researchers recommend consistent routines.","url":"https://example.com/nyt-sleep-study","topics":["Health","Science"]},
+    {"id":212,"title":"Ceasefire talks resume amid border tensions","source":"Al Jazeera","publishedAt":"2025-08-10T12:40:00Z","description":"Mediators push for phased de-escalation.","url":"https://example.com/aj-ceasefire","topics":["World","Politics"]},
+    {"id":213,"title":"Fintech guidelines updated by regulators","source":"Reuters","publishedAt":"2025-08-10T12:15:00Z","description":"Rules target transparency and consumer safety.","url":"https://example.com/reuters-fintech-rules","topics":["Business","World"]},
+    {"id":214,"title":"Lahore metro expansion gets approval","source":"Dawn","publishedAt":"2025-08-10T11:55:00Z","description":"Phase-II to add capacity across key corridors.","url":"https://example.com/dawn-metro","topics":["Business","World"]},
+    {"id":215,"title":"Foldable phones push toward mainstream","source":"The Verge","publishedAt":"2025-08-10T11:30:00Z","description":"Prices drop as hinge tech improves.","url":"https://example.com/verge-foldables","topics":["Technology","Business"]},
+    {"id":216,"title":"Artemis test schedule shifts by two weeks","source":"BBC","publishedAt":"2025-08-10T11:05:00Z","description":"Teams cite data reviews after engine tests.","url":"https://example.com/bbc-artemis-shift","topics":["Science","Technology"]}
+  ],
+  "hasMore": true
+}

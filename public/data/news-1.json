@@ -1,0 +1,17 @@
+{
+  "items": [
+    {"id":1,"title":"AI policy summit sets global targets","source":"Reuters","publishedAt":"2025-08-11T07:30:00Z","description":"Leaders agree on voluntary testing and safety benchmarks.","url":"https://example.com/reuters-ai-summit","topics":["Technology","World"]},
+    {"id":2,"title":"Pakistan clinches T20 thriller","source":"Dawn","publishedAt":"2025-08-11T06:10:00Z","description":"A last-over finish sends the crowd into a frenzy.","url":"https://example.com/dawn-t20","topics":["Sports","World"]},
+    {"id":3,"title":"Startups raise record seed rounds","source":"The Verge","publishedAt":"2025-08-11T05:35:00Z","description":"Hardware and AI tooling dominate early-stage funding.","url":"https://example.com/verge-seed","topics":["Startups","Technology"]},
+    {"id":4,"title":"New Gulf trade corridor announced","source":"Al Jazeera","publishedAt":"2025-08-11T04:55:00Z","description":"Ministers outline multi-modal transport link across the region.","url":"https://example.com/aj-gulf-corridor","topics":["Business","World"]},
+    {"id":5,"title":"NASA schedules next Moon mission test","source":"BBC","publishedAt":"2025-08-11T04:05:00Z","description":"Engineers prepare for a critical launch rehearsal.","url":"https://example.com/bbc-moon","topics":["Science","Technology"]},
+    {"id":6,"title":"Flood alerts issued across Punjab","source":"Dawn","publishedAt":"2025-08-11T03:25:00Z","description":"Authorities advise evacuation in low-lying areas.","url":"https://example.com/dawn-floods","topics":["World","Science"]},
+    {"id":7,"title":"VR headset sales jump as prices fall","source":"NYTimes","publishedAt":"2025-08-11T02:50:00Z","description":"Analysts see mainstream adoption accelerating.","url":"https://example.com/nyt-vr","topics":["Technology","Business"]},
+    {"id":8,"title":"Breakthrough in battery recycling","source":"Reuters","publishedAt":"2025-08-11T02:20:00Z","description":"New method recovers 95% of lithium with less energy.","url":"https://example.com/reuters-battery","topics":["Science","Business"]},
+    {"id":9,"title":"Local startups eye MENA expansion","source":"Dawn","publishedAt":"2025-08-11T01:40:00Z","description":"Founders target growth through partnerships.","url":"https://example.com/dawn-mena","topics":["Startups","Business"]},
+    {"id":10,"title":"Champions League qualifying results","source":"BBC","publishedAt":"2025-08-11T01:05:00Z","description":"Late goals decide tight fixtures.","url":"https://example.com/bbc-ucl","topics":["Sports","World"]},
+    {"id":11,"title":"Health officials warn heat risks","source":"Al Jazeera","publishedAt":"2025-08-11T00:40:00Z","description":"Advice issued for vulnerable populations.","url":"https://example.com/aj-heat","topics":["Health","World"]},
+    {"id":12,"title":"Developers adopt edge rendering","source":"The Verge","publishedAt":"2025-08-11T00:05:00Z","description":"Apps shift computation closer to users.","url":"https://example.com/verge-edge","topics":["Technology","Startups"]}
+  ],
+  "hasMore": true
+}

@@ -1,0 +1,15 @@
+{
+  "items": [
+    {"id":217,"title":"Community clinics pilot telehealth at scale","source":"NYTimes","publishedAt":"2025-08-10T10:45:00Z","description":"Early results show fewer ER visits.","url":"https://example.com/nyt-telehealth","topics":["Health","Technology"]},
+    {"id":218,"title":"Desalination breakthrough lowers energy needs","source":"Reuters","publishedAt":"2025-08-10T10:20:00Z","description":"Membrane design boosts throughput.","url":"https://example.com/reuters-desal","topics":["Science","World"]},
+    {"id":219,"title":"PSL franchise valuations rise on media deals","source":"Dawn","publishedAt":"2025-08-10T09:55:00Z","description":"League eyes broader international audience.","url":"https://example.com/dawn-psl-valuations","topics":["Sports","Business"]},
+    {"id":220,"title":"Indie devs’ cozy sim tops charts","source":"The Verge","publishedAt":"2025-08-10T09:35:00Z","description":"Community-driven updates fuel momentum.","url":"https://example.com/verge-indie-hit","topics":["Entertainment","Startups"]},
+    {"id":221,"title":"African fintech expands payments to MENA","source":"Al Jazeera","publishedAt":"2025-08-10T09:10:00Z","description":"Cross-border corridors open this quarter.","url":"https://example.com/aj-fintech-mena","topics":["Business","World"]},
+    {"id":222,"title":"Battery factory opens in Sindh SEZ","source":"Dawn","publishedAt":"2025-08-10T08:45:00Z","description":"Plant targets EV and storage markets.","url":"https://example.com/dawn-battery-sez","topics":["Science","Business"]},
+    {"id":223,"title":"EU drafts labels for AI-generated content","source":"Reuters","publishedAt":"2025-08-10T08:20:00Z","description":"Proposal seeks clearer disclosures online.","url":"https://example.com/reuters-ai-labels","topics":["Technology","World"]},
+    {"id":224,"title":"Blood test shows promise in early cancer screen","source":"NYTimes","publishedAt":"2025-08-10T07:55:00Z","description":"Trial expands to multi-center study.","url":"https://example.com/nyt-cancer-screen","topics":["Health","Science"]},
+    {"id":225,"title":"Carbon markets rally on policy clarity","source":"BBC","publishedAt":"2025-08-10T07:30:00Z","description":"Prices rebound after guidance update.","url":"https://example.com/bbc-carbon","topics":["Business","World"]},
+    {"id":226,"title":"Students ready CubeSat for low-Earth launch","source":"The Verge","publishedAt":"2025-08-10T07:05:00Z","description":"University team completes final checks.","url":"https://example.com/verge-cubesat","topics":["Science","Technology"]}
+  ],
+  "hasMore": false
+}
